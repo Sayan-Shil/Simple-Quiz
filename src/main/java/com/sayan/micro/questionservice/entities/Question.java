@@ -17,4 +17,5 @@ public class Question {
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
     private String question;
+    private Long quizId;
 }
